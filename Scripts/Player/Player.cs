@@ -9,9 +9,9 @@ public partial class Player : CharacterBody3D
     public Inventory Inventory { get; private set; } = new Inventory();
 
     [ExportGroup("Movement")]
-    [Export] private float _baseMovementSpeed = 5f;
+    [Export] private float _baseMovementSpeed = 7f;
     [Export] private float _rotationSpeed = 6f;
-    [Export] private float _jumpVelocity = 5f;
+    [Export] private float _jumpVelocity = 2f;
 
     [ExportGroup("References")]
     [Export] private CameraController _cameraController;
