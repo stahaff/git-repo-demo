@@ -1,0 +1,4 @@
+*.tscn filter=lfs diff=lfs merge=lfs -text lockable
+*.png filter=lfs diff=lfs merge=lfs -text lockable
+*.wav filter=lfs diff=lfs merge=lfs -text lockable
+*.tres filter=lfs diff=lfs merge=lfs -text lockable

@@ -1,9 +1,3 @@
-[gd_scene load_steps=3 format=3 uid="uid://cr26wim4pvye6"]
-
-[ext_resource type="PackedScene" uid="uid://dh036fgbbr5t2" path="res://Models/Environment/Sign.glb" id="1_x6s4n"]
-[ext_resource type="Material" uid="uid://m8vkluggyk0a" path="res://Materials/Sign_material.tres" id="2_pbq8e"]
-
-[node name="Wall_Sign" instance=ExtResource("1_x6s4n")]
-
-[node name="Wall_Sign_001" parent="." index="0"]
-surface_material_override/0 = ExtResource("2_pbq8e")
+version https://git-lfs.github.com/spec/v1
+oid sha256:b7fd5df508f29cb647be0f29d7c996d2fad544b870c6fa926555ee95a7790a66
+size 445
